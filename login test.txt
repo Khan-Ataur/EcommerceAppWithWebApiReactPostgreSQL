@@ -1,0 +1,12 @@
+  Then go to http://localhost:5173/login and use:
+  - Email: admin@shopeasy.com                                                                                             
+- Password: Admin@2026
+
+-- Customer:
+
+sazzad@gmail.com
+Pass: 123456
+shanjid@gmail.com
+Pass:123456
+
+
